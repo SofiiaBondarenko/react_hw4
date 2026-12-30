@@ -1,0 +1,37 @@
+.item{
+    height: 50px;
+    width: 300px;
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid rgb(164, 158, 158);
+    border-radius: 7px;
+    align-items: center;
+}
+
+.img{
+    width: 50px;
+}
+
+.status{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.status::before{
+    content: "";
+    display: flex;
+    align-self: center;
+        width: 10px;
+        height: 10px;
+            border-radius: 100%;
+}
+
+.online::before {
+    background-color: rgb(67, 198, 67);
+}
+
+.offline::before {
+    background-color: rgb(235, 64, 52);
+}
